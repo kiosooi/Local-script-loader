@@ -78,7 +78,7 @@ local Tab = Window:CreateTab("RECKLESS", 0) -- Title, Image
 local Button = Tab:CreateButton({
    Name = "another Acript guy script",
    Callback = function()
-   https://raw.githubusercontent.com/kiosooi/RECKLESS-Acript/refs/heads/main/Acript%20acript-- The function that takes place when the button is pressed
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/kiosooi/RECKLESS-Acript/refs/heads/main/Acript%20acript"))()-- The function that takes place when the button is pressed
    end,
 })
 
@@ -89,7 +89,7 @@ local Paragraph = Tab:CreateParagraph({Title = "Credits", Content = "Credits to 
 local Button = Tab:CreateButton({
    Name = "Reach",
    Callback = function()
-   https://raw.githubusercontent.com/kiosooi/molester-s-script/refs/heads/main/molester's%20reach%20(credits%20to%20him)-- The function that takes place when the button is pressed
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/kiosooi/molester-s-script/refs/heads/main/molester's%20reach%20(credits%20to%20him)"))()-- The function that takes place when the button is pressed
    end,
 })
 
