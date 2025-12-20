@@ -112,3 +112,12 @@ local Button = Tab:CreateButton({
    loadstring(game:HttpGet("https://raw.githubusercontent.com/kiosooi/DIVE-/refs/heads/main/DIVE%20v2.0a%20script"))()-- The function that takes place when the button is pressed
    end,
 })
+
+local Tab = Window:CreateTab("Misc", 0) -- Title, Image
+
+local Button = Tab:CreateButton({
+   Name = "Infinite Yield",
+   Callback = function()
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()-- The function that takes place when the button is pressed
+   end,
+})
